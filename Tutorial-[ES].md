@@ -22,10 +22,10 @@ crawlSystem:
 
 ```
 
-Este fichero está en el proyecto [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/blob/master/conf_tutorial.yml), para utlizarlo, tiene que estar al mismo nivel (de carpetas) que butler, como está en el proyecto.
+Este fichero está en el proyecto [conf_tutorial.yml] (https://github.com/Shathe/101CrawlersWeb/conf_tutorial.yml), para utlizarlo, tiene que estar al mismo nivel (de carpetas) que butler, como está en el proyecto.
 
 
-Vamos a ejecutar este [script] (https://github.com/Shathe/101CrawlersWeb/blob/master/Shell.sh) para que se nos habra a consola:
+Vamos a ejecutar este [script] (https://github.com/Shathe/101CrawlersWeb/butler.sh) para que se nos habra a consola:
 Supongamos que somos el usuario con identificador 1 y que es nuestro primer crawler.
 
 -1. Ejecutar la configuración: 
